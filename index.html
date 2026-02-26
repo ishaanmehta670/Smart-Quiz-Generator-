@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Quiz Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="light">
+    <div class="theme-toggle" id="themeToggle">
+        <span id="themeIcon">🌙</span>
+        <span class="theme-toggle-text" id="themeText">Dark</span>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🧠 Smart Quiz Generator</h1>
+            <p>Generate custom quizzes with AI for any subject</p>
+        </div>
+
+        <div class="main-card">
+            <div id="setup-section">
+                <div class="section">
+                    <h2>📚 Select Subject</h2>
+                    <div class="subject-grid">
+                        <div class="subject-card" data-subject="political-science">
+                            <h3>🏛️ Political Science</h3>
+                            <p>Government, politics, international relations</p>
+                        </div>
+                        <div class="subject-card" data-subject="computer-science">
+                            <h3>💻 Computer Science</h3>
+                            <p>Programming, algorithms, data structures</p>
+                        </div>
+                        <div class="subject-card" data-subject="mathematics">
+                            <h3>🔢 Mathematics</h3>
+                            <p>Algebra, calculus, statistics</p>
+                        </div>
+                        <div class="subject-card" data-subject="biology">
+                            <h3>🧬 Biology</h3>
+                            <p>Life sciences, genetics, ecology</p>
+                        </div>
+                        <div class="subject-card" data-subject="history">
+                            <h3>📜 History</h3>
+                            <p>World history, civilizations, events</p>
+                        </div>
+                        <div class="subject-card" data-subject="physics">
+                            <h3>⚛️ Physics</h3>
+                            <p>Mechanics, thermodynamics, quantum</p>
+                        </div>
+                        <div class="subject-card" data-subject="chemistry">
+                            <h3>🧪 Chemistry</h3>
+                            <p>Organic, inorganic, physical chemistry</p>
+                        </div>
+                        <div class="subject-card" data-subject="literature">
+                            <h3>📖 Literature</h3>
+                            <p>Classic works, poetry, literary analysis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-settings">
+                    <div class="setting-group">
+                        <label for="difficulty">🎯 Difficulty Level</label>
+                        <select id="difficulty">
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate" selected>Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                            <option value="expert">Expert</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label for="numQuestions">📊 Number of Questions</label>
+                        <select id="numQuestions">
+                            <option value="5" selected>5 Questions</option>
+                            <option value="10">10 Questions</option>
+                            <option value="15">15 Questions</option>
+                            <option value="20">20 Questions</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label for="focusArea">🎓 Focus Area (Optional)</label>
+                        <input type="text" id="focusArea" placeholder="e.g., Constitutional Law, Machine Learning">
+                    </div>
+                </div>
+
+                <button class="generate-btn" id="generateQuiz" disabled>
+                    Generate Quiz
+                </button>
+            </div>
+
+            <div id="quiz-section" class="hidden">
+                <div id="timer"></div>
+                <div class="quiz-container">
+                    <div id="quiz-content"></div>
+                    <button class="submit-btn" id="submitQuiz">Submit Quiz</button>
+                    <div id="quiz-results" class="hidden"></div>
+                </div>
+            </div>
+
+            <div id="score-section" class="hidden">
+                <h2 id="final-score"></h2>
+                <button id="play-again-btn">Play Again</button>
+            </div>
+
+            <div id="loading-section" class="hidden">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Generating your personalized quiz...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+
+</html>
